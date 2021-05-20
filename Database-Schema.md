@@ -59,6 +59,6 @@
 | column name    | data type | details.                |
 |----------------|-----------|-------------------------|
 |id              |integer.   |not null, primary key    |
-|tagName         |string     |not null
+|n.  ame         |string     |not null
 
 

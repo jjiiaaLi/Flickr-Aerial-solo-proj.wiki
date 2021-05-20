@@ -2,7 +2,8 @@ Welcome to the React-Redux-solo-proj wiki!
 
 ## [MVP List]
 
-List of features needed for the minimum viable product, MVP
+List of features needed for the minimum viable product, MVP.
+And mention of bonus features if time allows
 
 ## [Database Schema]
 

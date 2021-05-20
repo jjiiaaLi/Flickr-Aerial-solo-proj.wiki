@@ -7,9 +7,9 @@
 | id             | integer          | not null, primary key     |
 | username       | string           | not null, unique          |
 | email          | string           | not null, indexed, unique |
-| hashedPassword | binary string    | not null, unique          |
+| hashedPassword | binary string    | not null,                 |
 | created_at     | datetime         | not null                  |
-| updated-at     | datetime         | not null                  |
+| updated_at     | datetime         | not null                  |
 
 
 ## `photos`

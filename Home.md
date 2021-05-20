@@ -1,6 +1,6 @@
 Welcome to the React-Redux-solo-proj wiki!
 
-## [Feature List]
+## [MVP List]
 
 List of features needed for the minimum viable product, MVP
 
@@ -9,6 +9,7 @@ List of features needed for the minimum viable product, MVP
 Schema of the PostgresQL database
 
 ## [MVP List]
+[MVP List]: ./MVP-List
 
 ## [Database Schema]
-
+[Database Schema]: ./database-schema

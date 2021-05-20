@@ -19,11 +19,13 @@
 | id            | integer   | not null, primary key |
 | source        | string    | not null              |
 | userId        | integer   | not null, foreign key |
+| tagId         | integer.  |foreign key            |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
 
 * `userId` references `users` table
+* `tagId` references `tags`
 
 ## `comments`
 
@@ -33,19 +35,19 @@
 | content       | string    | not null              |
 | userId        | integer   | not null, foreign key |
 | photoId       | integer   | not null, foreign key |
-| tagId         | integer.  |foreign key            |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
 
 * `userId` references `user`
 * `photoId` references `photo`
-* `tagId` references `tags`
+
 
 ## `Bonus -- Favs`
 
 | column name    | data type | details.                |
 |----------------|-----------|-------------------------|
+|id              |integer.   |not null, primary key.   |
 |userId          |integer.   |not null, foreign key.   |
 |photoId         |integer.   |not null, foreign key.   |
 
@@ -56,6 +58,7 @@
 
 | column name    | data type | details.                |
 |----------------|-----------|-------------------------|
-|Id              |integer.   |not null, primary key    |
+|id              |integer.   |not null, primary key    |
+|tagName         |string     |not null
 
 

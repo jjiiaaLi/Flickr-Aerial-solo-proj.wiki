@@ -9,7 +9,7 @@ List of features needed for the minimum viable product, MVP
 Schema of the PostgresQL database
 
 ## [MVP List]
-[MVP List]: ./MVP-List
+[MVP List]: ./MVP-List.md
 
 ## [Database Schema]
 [Database Schema]: ./database-schema

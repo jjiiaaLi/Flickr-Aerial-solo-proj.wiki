@@ -20,6 +20,7 @@
 | source        | string    | not null              |
 | userId        | integer   | not null, foreign key |
 | tagId         | integer.  |foreign key            |
+| caption       | string.   | not null              |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 

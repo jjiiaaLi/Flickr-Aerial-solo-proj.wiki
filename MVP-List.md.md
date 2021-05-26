@@ -19,8 +19,11 @@ Flickr Clone
 ##3 Comments
 
 * Logged in users can create comments on photos of their own or other users' uploads
-* Bounus -- Logged in users can add a photo to their Fav folder
 
-##4 Bonus -- Tags
+##4 Albums
 
-* Logged in users can add tags to their photos much like Groups in Flickr or hashtags in other social media platforms 
+* Users can arrange their uploaded photos into Albums 
+
+##5 Bonus -- Tags
+
+* When logged in users upload a photo they can select from the available tags in a drop down selector

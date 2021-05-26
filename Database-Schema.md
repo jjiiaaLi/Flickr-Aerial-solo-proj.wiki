@@ -44,18 +44,19 @@
 * `photoId` references `photo`
 
 
-## `Bonus -- Favs`
+## `Album`
 
 | column name    | data type | details.                |
 |----------------|-----------|-------------------------|
 |id              |integer.   |not null, primary key.   |
+|name            |string.    |not null
 |userId          |integer.   |not null, foreign key.   |
 |photoId         |integer.   |not null, foreign key.   |
 
 * `userId` references `user`
 * `photoId` references `photo`
 
-## `Bonus -- Tags`
+## `Tags`
 
 | column name    | data type | details.                |
 |----------------|-----------|-------------------------|
